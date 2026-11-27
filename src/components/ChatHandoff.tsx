@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useMemo, useRef } from "react";
-import { parseChat, detectPlatform, AiPlatform, ChatMessage } from "@/lib/chatParser";
+import { parseChat, AiPlatform, ChatMessage } from "@/lib/chatParser";
 import { buildMarkdown, buildJson, buildSummary, buildPrompt, downloadText, getStats } from "@/lib/converter";
 
 type OutputMode = "summary" | "markdown" | "json" | "continue";
